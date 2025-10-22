@@ -1,0 +1,129 @@
+*{
+    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navigation {
+    position:absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 70px;
+    background-color: red;
+    box-shadow: 3px 3px 10px #888;
+}
+
+.navigation ul{
+    display:flex;
+    list-style-type: none;
+}
+
+.navigation a {
+    color: #333;
+    padding: 10px;
+    margin: 0 5px;
+}
+
+.navigation a:hover{
+    border-bottom: 4px #111 solid;
+}
+
+.navigation .flex{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+section {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px;
+    margin-top: 60px;
+    overflow:hidden;
+}
+
+.text-center
+{
+    text-align: center;
+}
+
+.home-content{
+    position:relative;
+    max-width: 600px;
+    max-height: 600px;
+    color: black;
+}
+
+.showcase{
+    position:relative;
+    height: 460px;
+    background-color: var(--primary-color);
+}
+
+.showcase-text{
+    animation: slideInFromLeft 1s ease-in;
+}
+
+.showcase-form {
+    position: relative;
+    top: 0px;
+    height: 300px;
+    width: 300px;
+    padding: 40px;
+    z-index: 100;
+}
+
+.showcase-form .form-control {
+    margin: 30px 0px;
+}
+
+.showcase-form input[type = "text"]
+{
+    border: 0;
+    border-bottom: 1px solid #b4becb;
+    padding: 3px;
+}
+
+.stats-heading {
+    max-width: 500px;
+    margin: auto;
+}
+
+.showcase::before, .showcase::after{
+    height: 500px;
+    bottom: -30px;
+    left: 0;
+    right: 0;
+    transform: skewY(-3deg);
+    --webkit-transform: skewY(-3deg);
+    -moz-transform: skewY(-3deg);
+    -ms-transform: skewY(-3deg);
+}
+
+.cli .grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.cli .grid >*:first-child{
+    grid-column: 1/span 2;
+    grid-row: 1/span 2
+}
+
+.cloud .grid {
+    grid-template-columns: 4fr 3fr;
+}
+
+@keyframes slideInFromLeft{
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
